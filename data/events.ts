@@ -9,16 +9,15 @@ export type Event = {
   type?: EventType
 }
 
-export const upcoming: Event[] = [
+export const upcoming: Event[] = []
+
+export const past: Event[] = [
   {
     title: 'NLP Reading Group',
     venue: 'Imperial College London, UK',
-    date: 'December 1, 2026',
+    date: '2026',
     type: 'Presentation',
   },
-]
-
-export const past: Event[] = [
   {
     title: 'Emerging Digital Methodologies Conference',
     venue: 'Jesus College, University of Oxford, UK',
