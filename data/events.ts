@@ -40,7 +40,7 @@ export const past: Event[] = [
   },
   {
     title: 'AI, Ethics, and Society',
-    venue: 'Pastoralraum Regio Kreuzlingen, Switzerland',
+    venue: 'Catholic Church of Kreuzlingen, Switzerland',
     date: '2026',
     type: 'Presentation',
   },

@@ -53,7 +53,8 @@ const papers: Paper[] = [
     authors: (
       <>
         <A href="https://hufe.info">Lorenz Hufe</A>, Niclas Griesshaber*, Gavin Greif*,{' '}
-        <A href="https://www.humanities.ox.ac.uk/people/sebastian-oliver-eck">Sebastian Oliver Eck</A>, and{' '}
+        <A href="https://www.humanities.ox.ac.uk/people/sebastian-oliver-eck">Sebastian Oliver Eck</A>,{' '}
+        Pieter Francois, Wojciech Samek, Christian Schroeder de Witt, and{' '}
         <A href="https://ai2050.schmidtsciences.org/fellow/philip-torr/">Philip Torr</A>
       </>
     ),
