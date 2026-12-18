@@ -36,7 +36,7 @@ export const past: Event[] = [
     venue: 'Jesus College, University of Oxford, UK',
     date: '2026',
     type: 'Panel',
-    note: 'chaired two panels, Building the Archive and Measuring the Text; presented the AI for History Team',
+    note: 'chaired two panels',
   },
   {
     title: 'AI, Ethics, and Society',
