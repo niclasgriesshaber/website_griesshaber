@@ -288,7 +288,7 @@ export default async function Blog() {
                         href={post.link}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="flex-shrink-0 block overflow-hidden rounded-md md:w-48 bg-gray-100"
+                        className="flex-shrink-0 block overflow-hidden rounded-md md:w-48 bg-white border border-gray-200"
                       >
                         {/* eslint-disable-next-line @next/next/no-img-element */}
                         <img
@@ -298,7 +298,7 @@ export default async function Blog() {
                           alt=""
                           width={400}
                           height={300}
-                          className="w-full md:w-48 aspect-[4/3] object-cover transition-transform duration-300 hover:scale-[1.02]"
+                          className="w-full md:w-48 aspect-[4/3] object-contain transition-transform duration-300 hover:scale-[1.02]"
                           /* The first two thumbnails are above the fold on both
                              mobile and desktop; lazy-loading them only delays them. */
                           loading={i < 2 ? 'eager' : 'lazy'}
