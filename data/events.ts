@@ -49,6 +49,7 @@ export const past: Event[] = [
     venue: 'Berlin, Germany',
     date: '2026',
     type: 'Presentation',
+    link: 'https://www.youtube.com/watch?v=efnNCuTvT28',
   },
   {
     title: 'AI in the Historical Humanities and Social Sciences',
